@@ -1,0 +1,116 @@
+[
+  {
+    "title": "GET /api/health: server status",
+    "method": "GET",
+    "url": "/api/health",
+    "status": 200
+  },
+  {
+    "title": "POST /api/register: new student (password hashed with bcrypt, JWT returned)",
+    "method": "POST",
+    "url": "/api/register",
+    "status": 201
+  },
+  {
+    "title": "POST /api/register: invalid input returns clear messages",
+    "method": "POST",
+    "url": "/api/register",
+    "status": 400
+  },
+  {
+    "title": "POST /api/login: instructor logs in and receives a JWT",
+    "method": "POST",
+    "url": "/api/login",
+    "status": 200
+  },
+  {
+    "title": "POST /api/login: wrong password",
+    "method": "POST",
+    "url": "/api/login",
+    "status": 401
+  },
+  {
+    "title": "GET /api/courses: public list of courses",
+    "method": "GET",
+    "url": "/api/courses",
+    "status": 200
+  },
+  {
+    "title": "POST /api/courses: instructor creates a course (JWT required)",
+    "method": "POST",
+    "url": "/api/courses",
+    "status": 201
+  },
+  {
+    "title": "PUT /api/courses/:id: update price and level",
+    "method": "PUT",
+    "url": "/api/courses/6b25075eba246a81b6f6446b",
+    "status": 200
+  },
+  {
+    "title": "POST /api/courses/:id/lessons: upload a lesson",
+    "method": "POST",
+    "url": "/api/courses/6b25075eba246a81b6f6446b/lessons",
+    "status": 201
+  },
+  {
+    "title": "POST /api/courses without a token -> 401",
+    "method": "POST",
+    "url": "/api/courses",
+    "status": 401
+  },
+  {
+    "title": "POST /api/courses as a STUDENT -> 403",
+    "method": "POST",
+    "url": "/api/courses",
+    "status": 403
+  },
+  {
+    "title": "GET /api/admin/analytics as a STUDENT -> 403",
+    "method": "GET",
+    "url": "/api/admin/analytics",
+    "status": 403
+  },
+  {
+    "title": "POST /api/enroll: student enrolls",
+    "method": "POST",
+    "url": "/api/enroll",
+    "status": 201
+  },
+  {
+    "title": "POST /api/enroll again -> 409",
+    "method": "POST",
+    "url": "/api/enroll",
+    "status": 409
+  },
+  {
+    "title": "GET /api/my-courses: student's enrolled courses",
+    "method": "GET",
+    "url": "/api/my-courses",
+    "status": 200
+  },
+  {
+    "title": "PUT /api/enroll/:id/progress: complete a lesson",
+    "method": "PUT",
+    "url": "/api/enroll/6b25075eba246a81b6f6446e/progress",
+    "status": 200
+  },
+  {
+    "title": "GET /api/admin/analytics (admin token)",
+    "method": "GET",
+    "url": "/api/admin/analytics",
+    "status": 200
+  },
+  {
+    "title": "DELETE /api/courses/:id",
+    "method": "DELETE",
+    "url": "/api/courses/6b25075eba246a81b6f6446b",
+    "status": 200
+  },
+  {
+    "title": "GET /api/courses/:id after deletion -> 404",
+    "method": "GET",
+    "url": "/api/courses/6b25075eba246a81b6f6446b",
+    "status": 404
+  }
+]
